@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<nav class="navbar">
+    <h1>Productivity Dashboard</h1>
+    <div class="nav-links">
+        <button onclick="showSection('todo')">Tasks</button>
+        <button onclick="showSection('contact')">Contact</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+</nav>
+
+<div class="main-layout">
+
+    <!-- TO DO SECTION -->
+    <section id="todoSection" class="card">
+        <h2 style="color: white;">To-Do List</h2>
+
+        <div class="todo-input">
+            <input type="text" id="taskInput" placeholder="Add task...">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <button class="clear-btn" onclick="clearTasks()">Clear All</button>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contactSection" class="card contact-card" style="color:black;">
+        <h2>Contact Form</h2>
+
+        <form id="contactForm" novalidate>
+
+            <input type="text" id="name" placeholder="Full Name">
+            <small id="nameError" class="error"></small>
+
+            <input type="email" id="email" placeholder="Email">
+            <small id="emailError" class="error"></small>
+
+            <textarea id="message" placeholder="Message"></textarea>
+            <small id="messageError" class="error"></small>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

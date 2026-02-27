@@ -1,0 +1,233 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    min-height: 100vh;
+    /* background: linear-gradient(135deg, #1e3c72, #2a5298); */
+    background-image: url("https://img.freepik.com/premium-vector/global-network-connections-abstract-vector-neural-networks-cyberspace-futuristic-grid-artificial-intelligence-technology-virtual-cyber-dynamic_813854-283.jpg?semt=ais_user_personalization&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.dashboard-body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+/* =========================
+   CENTER LOGIN PAGE
+========================= */
+.center-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   CARD STYLE
+========================= */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20231001/pngtree-completed-to-do-list-icon-a-3d-rendering-of-a-notebook-image_13576111.png");
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+.contact-card {
+    background: url("https://img.freepik.com/free-photo/architecture-concept-with-notepad_23-2147813124.jpg?semt=ais_user_personalization&w=740&q=80") no-repeat center center;
+    background-size: cover;
+    color: white;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   LOGIN CARD
+========================= */
+.login-card {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* =========================
+   NAVBAR (FLEXBOX)
+========================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(8px);
+    color: white;
+}
+
+.navbar h1 {
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.nav-links button {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav-links button:hover {
+    background: white;
+    color: #2a5298;
+}
+
+/* =========================
+   MAIN GRID LAYOUT
+========================= */
+.main-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 40px;
+}
+
+/* =========================
+   INPUTS & TEXTAREA
+========================= */
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #2a5298;
+    box-shadow: 0 0 8px rgba(42, 82, 152, 0.4);
+    outline: none;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+    margin-top: 12px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #2a5298, #1e3c72);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* =========================
+   TO-DO SECTION
+========================= */
+.todo-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#taskList {
+    list-style: none;
+    margin-top: 10px;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background: #f1f3f8;
+    transition: 0.3s ease;
+}
+
+#taskList li:hover {
+    background: #e2e8f5;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #777;
+    opacity: 0.7;
+}
+
+/* =========================
+   CLEAR BUTTON
+========================= */
+.clear-btn {
+    background: linear-gradient(135deg, #c0392b, #e74c3c);
+}
+
+.clear-btn:hover {
+    background: linear-gradient(135deg, #a93226, #c0392b);
+}
+
+/* =========================
+   ERROR MESSAGES
+========================= */
+.error {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 900px) {
+    .main-layout {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
